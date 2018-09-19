@@ -1,1 +1,1 @@
-Welcome to the java-study-racingGame wiki!
+ECONOVATION 자바 스터디 팀 입니다.
